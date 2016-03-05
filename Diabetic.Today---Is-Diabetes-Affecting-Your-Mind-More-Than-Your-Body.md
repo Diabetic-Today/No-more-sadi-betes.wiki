@@ -1,4 +1,4 @@
-It is very normal for one to panic at the mention of the word “Diabetes”
+It is very normal for one to panic at the mention of the word “”
 If you are suffering from this alarming disease, it is worth caution and worry but to the extent that it helps you recover from it and not bog you down and handicap you mentally.
 
 Once you are aware that your body has strayed away from one of its routine processes of producing the Insulin that helps absorb the sugar from your food intake you do need to ring the bell!!! But rest assured that recovery is a sure shot and if you put in the effort, things will get back to normal, the new normal.
@@ -16,9 +16,13 @@ The moment your mind is unoccupied you will feel it crave for goodies and treats
 **http://www.diabetic.today/nutrition-goals-a-very-heavy-defeat-for-us-all/**
 **http://www.diabetic.today/wellness/**
 
-Contact Details:
-Diabetic Today
-Phone: +91 9930319683 / 022- 66395400
-Email: hello@diabetic.today
-Our Website: http://www.diabetic.today/
-Facebook: https://www.facebook.com/diabetic.today
+**Contact Details:**
+**Diabetic Today**
+
+**Phone: +91 9930319683 / 022- 66395400**
+
+**Email: hello@diabetic.today**
+
+**Our Website: http://www.diabetic.today/**
+
+**Facebook: https://www.facebook.com/diabetic.today**
