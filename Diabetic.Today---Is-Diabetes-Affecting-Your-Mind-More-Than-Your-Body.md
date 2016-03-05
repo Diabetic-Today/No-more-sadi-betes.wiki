@@ -1,4 +1,4 @@
-It is very normal for one to panic at the mention of the word “”
+It is very normal for one to panic at the mention of the word “[Diabetes](http://www.diabetic.today/is-diabetes-affecting-your-mind-more-than-your-body/)”
 If you are suffering from this alarming disease, it is worth caution and worry but to the extent that it helps you recover from it and not bog you down and handicap you mentally.
 
 Once you are aware that your body has strayed away from one of its routine processes of producing the Insulin that helps absorb the sugar from your food intake you do need to ring the bell!!! But rest assured that recovery is a sure shot and if you put in the effort, things will get back to normal, the new normal.
